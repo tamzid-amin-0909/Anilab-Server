@@ -1,7 +1,7 @@
 {
   "isTest": true,
   "openForAll": true,
-  "testUrl": "https://anifem.net/api/v1/app",
+  "testUrl": "https://anifam.net/api/v1/app",
   "android": {
     "latestVersion": "0.0.10",
     "forceUpdate": false,
