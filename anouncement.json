@@ -1,0 +1,22 @@
+{
+  "announcement": {
+    "id": "main-2026-10-13",
+    "active": true,
+    "title": "Th3-Anime – Current Status & Update",
+    "description": "Hello Everyone,\nDue to my current workload, college, and limited time to manage everything, Th3-Anime development is temporarily on hold.\n\nThe project isn't abandoned! ❤️ I'll return to development as soon as my schedule allows and I can dedicate time to it again.\n\nThank you to everyone who has supported Th3-Anime and been part of this journey. 🩵 Your patience and continued support mean a lot.\n\nTh3-Anime isn't over. Just taking a little break. 💚",
+    "imageUrl": "",
+    "buttons": [
+      {
+        "text": "Support App",
+        "url": "",
+        "action": "link",
+        "style": "primary"
+      },
+      {
+        "text": "Got it",
+        "action": "close",
+        "style": "secondary"
+      }
+    ]
+  }
+}
