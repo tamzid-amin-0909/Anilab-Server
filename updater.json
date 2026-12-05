@@ -5,7 +5,7 @@
   "android": {
     "latestVersion": "0.0.10",
     "forceUpdate": false,
-    "downloadUrl": "https://th3-anime.pages.dev",
+    "downloadUrl": "https://anilab-server.pages.dev",
     "releaseNotes": [
       "v0.0.10-Beta",
       "Added 3 new reliable streaming servers (more coming soon)",
