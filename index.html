@@ -1,1 +1,517 @@
-Anilab
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anilab — Official Download via Telegram @AnilabPro</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            300: '#fda4af',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#dc143c', // True Crimson
+                            700: '#b91c1c',
+                            800: '#991b1b',
+                            900: '#7f1d1d',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-crimson-600 selection:text-white overflow-x-hidden">
+
+    <!-- Toast Notification Container (Replaces alert()) -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-800 flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-crimson-600 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check text-white text-sm"></i>
+            </div>
+            <div>
+                <p class="font-semibold text-sm" id="toast-title">Copied to Clipboard!</p>
+                <p class="text-xs text-slate-300" id="toast-message">@AnilabPro is ready to paste in Telegram.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-crimson-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-crimson-600 flex items-center justify-center text-white shadow-lg shadow-crimson-600/30 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-play text-lg ml-0.5"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display font-extrabold text-xl tracking-tight text-slate-900 leading-none">
+                        ANI<span class="text-crimson-600">LAB</span>
+                    </span>
+                    <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-400 mt-0.5">Official Hub</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#features" class="hover:text-crimson-600 transition-colors">Features</a>
+                <a href="#how-to-download" class="hover:text-crimson-600 transition-colors">How to Download</a>
+                <a href="#faq" class="hover:text-crimson-600 transition-colors">FAQ</a>
+            </nav>
+
+            <!-- Top Action CTA -->
+            <div class="flex items-center gap-3">
+                <a href="https://t.me/AnilabPro" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-2 bg-crimson-600 hover:bg-crimson-700 text-white font-semibold text-sm px-4 py-2.5 sm:px-5 sm:py-2.5 rounded-xl shadow-md shadow-crimson-600/20 hover:shadow-lg hover:shadow-crimson-600/30 transition-all active:scale-95">
+                    <i class="fa-brands fa-telegram text-base"></i>
+                    <span>@AnilabPro</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main>
+        <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden">
+            <!-- Subtle Crimson Background Accents -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-gradient-to-b from-crimson-50/80 to-transparent rounded-full blur-3xl -z-10 pointer-events-none"></div>
+
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Hero Content -->
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <!-- Status Badge -->
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-crimson-50 border border-crimson-200 text-crimson-700 text-xs sm:text-sm font-semibold mb-6">
+                            <span class="w-2 h-2 rounded-full bg-crimson-600 animate-ping"></span>
+                            <span>Latest Version Available Exclusively on Telegram</span>
+                        </div>
+
+                        <!-- Main Headline -->
+                        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-900 tracking-tight leading-[1.12] mb-6">
+                            Download <span class="text-crimson-600">Anilab</span> Direct From Telegram
+                        </h1>
+
+                        <!-- Subheadline -->
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                            Stream your favorite anime in crisp 1080p HD without limits. Get the official, ad-free, and verified Anilab APK directly from our Telegram channel <strong class="text-crimson-600 font-bold">@AnilabPro</strong>.
+                        </p>
+
+                        <!-- Primary CTA Group -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+                            <!-- Direct Telegram Link Button -->
+                            <a href="https://t.me/AnilabPro" target="_blank" rel="noopener noreferrer"
+                               class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl shadow-crimson-600/25 hover:shadow-2xl hover:shadow-crimson-600/35 transition-all transform hover:-translate-y-0.5 active:translate-y-0">
+                                <i class="fa-brands fa-telegram text-2xl"></i>
+                                <span>Download via @AnilabPro</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
+                            </a>
+
+                            <!-- Copy Handle Button -->
+                            <button onclick="copyHandle()"
+                                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-crimson-50 text-slate-800 hover:text-crimson-700 border-2 border-slate-200 hover:border-crimson-300 font-semibold text-base px-6 py-4 rounded-2xl transition-all active:scale-95 cursor-pointer">
+                                <i class="fa-regular fa-copy text-crimson-600"></i>
+                                <span>Copy @AnilabPro</span>
+                            </button>
+                        </div>
+
+                        <!-- Trust Indicators -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-500 font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-shield-halved text-crimson-600"></i> 100% Virus-Free APK
+                            </span>
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-bolt text-crimson-600"></i> Fast Direct Telegram File
+                            </span>
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-closed-captioning text-crimson-600"></i> Sub & Dub Supported
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Interactive Card -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-md animate-float">
+                            <!-- Decorative Back Card -->
+                            <div class="absolute -inset-2 bg-gradient-to-tr from-crimson-600 to-crimson-400 rounded-3xl opacity-15 blur-xl"></div>
+                            
+                            <!-- Main Telegram Channel Preview Card -->
+                            <div class="relative bg-white rounded-3xl border border-crimson-100 shadow-2xl shadow-slate-200/70 p-6 sm:p-8">
+                                <!-- Top Bar -->
+                                <div class="flex items-center justify-between pb-6 border-b border-slate-100">
+                                    <div class="flex items-center gap-3.5">
+                                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-600 to-crimson-800 flex items-center justify-center text-white shadow-lg shadow-crimson-600/30">
+                                            <i class="fa-solid fa-play text-2xl ml-1"></i>
+                                        </div>
+                                        <div>
+                                            <div class="flex items-center gap-1.5">
+                                                <h2 class="font-display font-bold text-lg text-slate-900">Anilab Official</h2>
+                                                <i class="fa-solid fa-circle-check text-crimson-600 text-sm" title="Verified Channel"></i>
+                                            </div>
+                                            <p class="text-sm font-semibold text-crimson-600">@AnilabPro</p>
+                                        </div>
+                                    </div>
+                                    <span class="px-3 py-1 rounded-full bg-crimson-50 text-crimson-700 text-xs font-bold border border-crimson-200">
+                                        APK
+                                    </span>
+                                </div>
+
+                                <!-- File Preview Box inside Card -->
+                                <div class="my-6 p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-4">
+                                    <div class="flex items-center gap-3.5 min-w-0">
+                                        <div class="w-12 h-12 rounded-xl bg-crimson-600 text-white flex items-center justify-center shrink-0">
+                                            <i class="fa-brands fa-android text-2xl"></i>
+                                        </div>
+                                        <div class="truncate">
+                                            <p class="font-bold text-sm text-slate-900 truncate">Anilab_Latest_Official.apk</p>
+                                            <p class="text-xs text-slate-500 mt-0.5">Android 6.0+ • Full HD • Free</p>
+                                        </div>
+                                    </div>
+                                    <a href="https://t.me/AnilabPro" target="_blank" rel="noopener noreferrer" 
+                                       aria-label="Download APK on Telegram"
+                                       class="w-10 h-10 rounded-xl bg-crimson-100 hover:bg-crimson-600 text-crimson-600 hover:text-white flex items-center justify-center transition-colors shrink-0">
+                                        <i class="fa-solid fa-download"></i>
+                                    </a>
+                                </div>
+
+                                <!-- Channel Stats -->
+                                <div class="grid grid-cols-3 gap-2 text-center py-3 mb-6 rounded-2xl bg-crimson-50/50 border border-crimson-100">
+                                    <div>
+                                        <p class="font-display font-extrabold text-base sm:text-lg text-slate-900">1080p</p>
+                                        <p class="text-[11px] font-medium text-slate-500">HD Quality</p>
+                                    </div>
+                                    <div class="border-x border-crimson-100">
+                                        <p class="font-display font-extrabold text-base sm:text-lg text-crimson-600">FREE</p>
+                                        <p class="text-[11px] font-medium text-slate-500">No Sign-up</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-display font-extrabold text-base sm:text-lg text-slate-900">24/7</p>
+                                        <p class="text-[11px] font-medium text-slate-500">Fast Updates</p>
+                                    </div>
+                                </div>
+
+                                <!-- Card CTA -->
+                                <a href="https://t.me/AnilabPro" target="_blank" rel="noopener noreferrer"
+                                   class="w-full flex items-center justify-center gap-2 bg-slate-900 hover:bg-crimson-600 text-white font-semibold py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                    <i class="fa-brands fa-telegram text-lg"></i>
+                                    <span>Open in Telegram App</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- How To Download Step-by-Step Section -->
+        <section id="how-to-download" class="py-16 sm:py-24 bg-slate-50 border-y border-slate-100">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-crimson-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Quick Setup Guide</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                        How to Get Anilab from <span class="text-crimson-600">@AnilabPro</span>
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        Follow these three simple steps to safely download and install the latest Anilab app on your device via Telegram.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                    <!-- Step 1 -->
+                    <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-crimson-200 transition-all relative">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-600 text-white font-display font-extrabold text-xl flex items-center justify-center mb-6 shadow-md shadow-crimson-600/20">
+                            1
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Open Telegram</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Launch the Telegram app on your Android phone, tablet, or desktop, or click our direct button above.
+                        </p>
+                        <div class="inline-flex items-center gap-2 text-xs font-semibold text-crimson-600 bg-crimson-50 px-3 py-1.5 rounded-lg">
+                            <i class="fa-brands fa-telegram"></i> Telegram App Required
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-crimson-200 transition-all relative">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-600 text-white font-display font-extrabold text-xl flex items-center justify-center mb-6 shadow-md shadow-crimson-600/20">
+                            2
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Search @AnilabPro</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Type <strong class="text-slate-900">@AnilabPro</strong> in the Telegram search bar and join the official channel to locate the pinned APK file.
+                        </p>
+                        <button onclick="copyHandle()" class="inline-flex items-center gap-2 text-xs font-semibold text-crimson-600 hover:text-white bg-crimson-50 hover:bg-crimson-600 px-3 py-1.5 rounded-lg transition-colors cursor-pointer">
+                            <i class="fa-regular fa-copy"></i> Copy @AnilabPro
+                        </button>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-crimson-200 transition-all relative">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-600 text-white font-display font-extrabold text-xl flex items-center justify-center mb-6 shadow-md shadow-crimson-600/20">
+                            3
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Download & Install</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Tap the Anilab APK file in the channel, allow installation from unknown sources if prompted, and start watching!
+                        </p>
+                        <div class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg">
+                            <i class="fa-solid fa-circle-check"></i> Ready to Stream
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Highlight Section -->
+        <section id="features" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-crimson-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Why Choose Anilab</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                        Built for True Anime Fans
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        Everything you need for a smooth, uninterrupted anime streaming experience in one lightweight app.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Feature 1 -->
+                    <div class="p-6 rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-lg hover:border-crimson-100 transition-all">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-50 text-crimson-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-film"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">1080p Ultra HD</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Crystal-clear video playback with multiple server options and adaptive bitrate streaming.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="p-6 rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-lg hover:border-crimson-100 transition-all">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-50 text-crimson-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Sub & Dub Library</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Switch seamlessly between original Japanese audio with multi-language subtitles and English dubs.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="p-6 rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-lg hover:border-crimson-100 transition-all">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-50 text-crimson-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-cloud-arrow-down"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Offline Downloads</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Save episodes directly inside the app to watch offline anywhere without mobile data.
+                        </p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="p-6 rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-lg hover:border-crimson-100 transition-all">
+                        <div class="w-12 h-12 rounded-2xl bg-crimson-50 text-crimson-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-rotate"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Instant Updates</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            New simulcast episodes drop minutes after broadcast, with app updates posted on @AnilabPro.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion Section -->
+        <section id="faq" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-100">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">
+                        Frequently Asked Questions
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                        <button onclick="toggleFaq(1)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-slate-900 hover:text-crimson-600 transition-colors cursor-pointer">
+                            <span>Where do I download the official Anilab APK?</span>
+                            <i id="faq-icon-1" class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+                        </button>
+                        <div id="faq-content-1" class="px-6 pb-4 text-sm text-slate-600 leading-relaxed">
+                            You can download the official, verified Anilab APK directly from our Telegram channel <strong class="text-crimson-600">@AnilabPro</strong>. Click any "Download via @AnilabPro" button on this page to open the channel immediately.
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                        <button onclick="toggleFaq(2)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-slate-900 hover:text-crimson-600 transition-colors cursor-pointer">
+                            <span>Is Anilab completely free to use?</span>
+                            <i id="faq-icon-2" class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+                        </button>
+                        <div id="faq-content-2" class="hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed">
+                            Yes! Anilab is 100% free to download and stream. No subscription or credit card is required.
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                        <button onclick="toggleFaq(3)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-slate-900 hover:text-crimson-600 transition-colors cursor-pointer">
+                            <span>How do I get future app updates?</span>
+                            <i id="faq-icon-3" class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+                        </button>
+                        <div id="faq-content-3" class="hidden px-6 pb-4 text-sm text-slate-600 leading-relaxed">
+                            Simply stay subscribed to <strong class="text-crimson-600">@AnilabPro</strong> on Telegram. Every new version and patch is uploaded there first with direct APK downloads.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Crimson Banner CTA -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+            <div class="max-w-5xl mx-auto rounded-3xl bg-gradient-to-br from-crimson-600 via-crimson-700 to-crimson-900 p-8 sm:p-14 text-center text-white shadow-2xl shadow-crimson-600/30 relative overflow-hidden">
+                <!-- Decorative Circles -->
+                <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-black/20 blur-2xl pointer-events-none"></div>
+
+                <div class="relative z-10 max-w-2xl mx-auto">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-sm text-white text-xs sm:text-sm font-semibold mb-6">
+                        <i class="fa-brands fa-telegram"></i>
+                        <span>Official Telegram Distribution</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight mb-4">
+                        Ready to Watch?
+                    </h2>
+                    <p class="text-crimson-100 text-base sm:text-lg mb-8">
+                        Join thousands of anime fans and download Anilab right now from <strong class="text-white underline decoration-white/50 underline-offset-4">@AnilabPro</strong> on Telegram.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="https://t.me/AnilabPro" target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white text-crimson-700 hover:bg-crimson-50 font-extrabold text-base sm:text-lg px-8 py-4 rounded-2xl shadow-lg transition-transform hover:scale-105 active:scale-95">
+                            <i class="fa-brands fa-telegram text-2xl text-crimson-600"></i>
+                            <span>Join @AnilabPro & Download</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-100 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-crimson-600 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                </div>
+                <span class="font-display font-extrabold text-lg text-slate-900">
+                    ANI<span class="text-crimson-600">LAB</span>
+                </span>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-500 text-center">
+                Download Anilab exclusively via Telegram: 
+                <a href="https://t.me/AnilabPro" target="_blank" rel="noopener noreferrer" class="font-bold text-crimson-600 hover:underline">@AnilabPro</a>
+            </p>
+
+            <div class="text-xs text-slate-400">
+                &copy; 2026 Anilab Hub. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        /**
+         * Copies '@AnilabPro' to clipboard using reliable fallback method
+         * and triggers a sleek custom toast notification.
+         */
+        function copyHandle() {
+            const handleText = '@AnilabPro';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = handleText;
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+
+            try {
+                document.execCommand('copy');
+                showToast('Copied @AnilabPro!', 'Paste it in Telegram search to download Anilab.');
+            } catch (err) {
+                showToast('Channel: @AnilabPro', 'Search @AnilabPro directly in Telegram.');
+            } finally {
+                document.body.removeChild(tempInput);
+            }
+        }
+
+        /**
+         * Displays the custom toast notification smoothly
+         */
+        let toastTimeout;
+        function showToast(title, message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+
+            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            }, 3200);
+        }
+
+        /**
+         * Toggles FAQ accordion items smoothly
+         */
+        function toggleFaq(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            
+            const isHidden = content.classList.contains('hidden');
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>
+
