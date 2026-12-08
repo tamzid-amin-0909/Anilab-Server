@@ -3,18 +3,13 @@
   "openForAll": true,
   "testUrl": "https://anifam.net/api/v1/app",
   "android": {
-    "latestVersion": "0.0.10",
+    "latestVersion": "0.0.11",
     "forceUpdate": false,
     "downloadUrl": "https://anilab-server.pages.dev",
     "releaseNotes": [
-      "v0.0.10-Beta",
-      "Added 3 new reliable streaming servers (more coming soon)",
-      "Automatic server fallback if a source fails",
-      "Added episode release date & time",
-      "Improved app performance and streaming",
-      "Improved external downloads",
-      "Added Age Rating & Rated filters",
-      "Fixed schedule and multiple bugs",
+      "v0.0.11-Beta",
+      "Major Bug Fixed",
+      "Performance Upgraded",
       "General stability improvements"
     ]
   }
