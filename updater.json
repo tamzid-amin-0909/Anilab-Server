@@ -1,5 +1,5 @@
 {
-  "isTest": false,
+  "isTest": true,
   "openForAll": true,
   "testUrl": "https://anifam.net/api/v1/app",
   "android": {
