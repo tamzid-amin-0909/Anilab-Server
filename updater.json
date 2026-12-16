@@ -2,8 +2,9 @@
   "isTest": false,
   "openForAll": true,
   "testUrl": "https://anifam.net/api/v1/app",
+  "morelikethis": "1",
   "android": {
-    "latestVersion": "0.0.11",
+    "latestVersion": "1.1.5",
     "forceUpdate": false,
     "downloadUrl": "https://anilab-server.pages.dev",
     "releaseNotes": [
