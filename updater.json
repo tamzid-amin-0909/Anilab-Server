@@ -8,7 +8,7 @@
     "forceUpdate": false,
     "downloadUrl": "https://anilab-server.pages.dev",
     "releaseNotes": [
-      "v0.0.11-Beta",
+      "v1.1.6",
       "Major Bug Fixed",
       "Performance Upgraded",
       "General stability improvements"
