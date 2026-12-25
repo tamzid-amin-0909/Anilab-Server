@@ -4,13 +4,13 @@
   "testUrl": "https://anifam.net/api/v1/app",
   "morelikethis": "1",
   "android": {
-    "latestVersion": "1.1.7",
+    "latestVersion": "1.1.9",
     "forceUpdate": false,
     "downloadUrl": "https://anilab-server.pages.dev",
     "releaseNotes": [
-      "v1.1.7",
-      "Major Bug Fixed",
-      "Performance Upgraded",
+      "v1.1.9",
+      "Anime Card added",
+      "Mixed Mode added",
       "General stability improvements"
     ]
   }
